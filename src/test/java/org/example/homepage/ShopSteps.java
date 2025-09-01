@@ -20,7 +20,7 @@ public class ShopSteps {
         chrome.findElement(By.xpath("//h1[text() = \"Gear for Modern Feline Warriors\" ]")).isDisplayed();
     }
 
-    @When("Я нажимаю на кнопку Shop")
+    @When("Я нажимаю на кнопку \"Shop\"")
     public void openShopTab() {
         chrome.findElement(By.xpath("//div[text()='Shop']")).click();
     }
@@ -30,7 +30,7 @@ public class ShopSteps {
         chrome.findElement(By.xpath("//a[@class='product-card w-inline-block'][1]")).click();
     }
 
-    @When("Я нажимаю кнопку Add to Bag")
+    @When("Я нажимаю кнопку \"Add to Bag\"")
     public void addToBagClick(){
         chrome.findElement(By.xpath("//input[@class='w-commerce-commerceaddtocartbutton add-to-cart-button']")).click();
     }
@@ -45,15 +45,15 @@ public class ShopSteps {
         chrome.findElement(By.xpath("//a[text()='Continue to Checkout']")).isDisplayed();
     }
 
-    @When("Я нажимаю на ссылку About в верхнем меню")
+    @When("Я нажимаю на ссылку \"About\" в верхнем меню")
     public void clickOnPageAbout(){
         chrome.findElement(By.xpath("//div[text()='About']")).click();
     }
 
-    @Then("Я должен попасть на страницу с заголовком About")
+    @Then("Я должен попасть на страницу с заголовком \"About\"")
     public void pageAboutIsdisplayed(){
-        String pageIsDisplayed = chrome.findElement(By.xpath("//h1[text() = \"Gear for Modern Feline Warriors\" ]")).getText();
-        Assertions.assertEquals("Cat-approved gear for every mission", pageIsDisplayed.toLowerCase());
+        String pageIsDisplayed = chrome.findElement(By.xpath("//h1[text() = \"Cat-approved gear for every mission\" ]")).getText();
+        Assertions.assertEquals("cat-approved gear for every mission", pageIsDisplayed.toLowerCase());
     }
 
     /*
